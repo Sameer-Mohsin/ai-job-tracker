@@ -5,7 +5,10 @@ import multipart from '@fastify/multipart';
 import dotenv from 'dotenv';
 
 // Load environment variables
-dotenv.config();
+if (process.env.NODE_ENV !== 'production') {
+  dotenv.config();
+}
+
 
 // Import routes
 import authRoutes from './routes/auth.js';
@@ -20,9 +23,10 @@ const fastify = Fastify({
 
 // Register plugins
 await fastify.register(cors, {
-  origin: ['http://localhost:5173', 'http://localhost:3000'],
+  origin: true, // allow all origins
   credentials: true
 });
+
 
 await fastify.register(jwt, {
   secret: process.env.JWT_SECRET || 'default-secret-change-in-production'
@@ -35,7 +39,7 @@ await fastify.register(multipart, {
 });
 
 // Auth decorator
-fastify.decorate('authenticate', async function(request, reply) {
+fastify.decorate('authenticate', async function (request, reply) {
   try {
     await request.jwtVerify();
   } catch (err) {
@@ -52,7 +56,7 @@ fastify.register(assistantRoutes, { prefix: '/api/assistant' });
 
 // Health check
 fastify.get('/api/health', async () => {
-  return { 
+  return {
     status: 'ok',
     mode: process.env.OPENAI_API_KEY ? 'production' : 'mock',
     timestamp: new Date().toISOString()
@@ -64,7 +68,7 @@ const start = async () => {
   try {
     const port = process.env.PORT || 3001;
     await fastify.listen({ port, host: '0.0.0.0' });
-    console.log(`🚀 Server running on http://localhost:${port}`);
+    console.log(`🚀 Server running on port ${port}`);
     console.log(`📦 Mode: ${process.env.OPENAI_API_KEY ? 'Production (AI enabled)' : 'Mock (using sample data)'}`);
   } catch (err) {
     fastify.log.error(err);
