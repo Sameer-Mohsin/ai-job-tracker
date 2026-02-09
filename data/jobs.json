@@ -1,0 +1,904 @@
+{
+  "jobs": [
+    {
+      "id": "job-1",
+      "title": "Senior Frontend Developer",
+      "company": "TechFlow Inc",
+      "location": "Remote",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, TypeScript, Node.js, PostgreSQL. This role requires 3+ years of experience.",
+      "salary": "$120k - $176k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/1",
+      "postedAt": "2026-01-26T13:54:25.097Z",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "job-2",
+      "title": "Backend Engineer",
+      "company": "DataStream Labs",
+      "location": "New York, NY",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Python, Django, AWS, Docker. This role requires 4+ years of experience.",
+      "salary": "$132k - $130k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/2",
+      "postedAt": "2026-01-23T13:54:25.097Z",
+      "skills": [
+        "Python",
+        "Django",
+        "AWS",
+        "Docker"
+      ]
+    },
+    {
+      "id": "job-3",
+      "title": "Full Stack Developer",
+      "company": "CloudNine Systems",
+      "location": "Remote",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Vue, JavaScript, MongoDB, Express. This role requires 1+ years of experience.",
+      "salary": "$104k - $178k",
+      "jobType": "internship",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/3",
+      "postedAt": "2026-01-29T13:54:25.097Z",
+      "skills": [
+        "Vue",
+        "JavaScript",
+        "MongoDB",
+        "Express"
+      ]
+    },
+    {
+      "id": "job-4",
+      "title": "React Developer",
+      "company": "InnovateTech",
+      "location": "Seattle, WA",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: Java, Spring, Kubernetes, MySQL. This role requires 4+ years of experience.",
+      "salary": "$146k - $161k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/4",
+      "postedAt": "2026-01-19T13:54:25.097Z",
+      "skills": [
+        "Java",
+        "Spring",
+        "Kubernetes",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "job-5",
+      "title": "Node.js Engineer",
+      "company": "PixelPerfect Studios",
+      "location": "Remote",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, Python, Flask, Redis. This role requires 2+ years of experience.",
+      "salary": "$130k - $198k",
+      "jobType": "internship",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/5",
+      "postedAt": "2026-01-26T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Python",
+        "Flask",
+        "Redis"
+      ]
+    },
+    {
+      "id": "job-6",
+      "title": "Python Developer",
+      "company": "CodeCraft Solutions",
+      "location": "Bangalore, India",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Angular, TypeScript, Azure, SQL. This role requires 4+ years of experience.",
+      "salary": "$111k - $146k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/6",
+      "postedAt": "2026-01-28T13:54:25.097Z",
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "Azure",
+        "SQL"
+      ]
+    },
+    {
+      "id": "job-7",
+      "title": "DevOps Engineer",
+      "company": "NextGen Software",
+      "location": "London, UK",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Node.js, GraphQL, AWS, MongoDB. This role requires 3+ years of experience.",
+      "salary": "$119k - $136k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/7",
+      "postedAt": "2026-01-31T13:54:25.097Z",
+      "skills": [
+        "Node.js",
+        "GraphQL",
+        "AWS",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "job-8",
+      "title": "Software Engineer",
+      "company": "DevOps Pro",
+      "location": "Berlin, Germany",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: React, Next.js, Tailwind, Prisma. This role requires 3+ years of experience.",
+      "salary": "$122k - $170k",
+      "jobType": "contract",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/8",
+      "postedAt": "2026-01-11T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Next.js",
+        "Tailwind",
+        "Prisma"
+      ]
+    },
+    {
+      "id": "job-9",
+      "title": "Junior Developer",
+      "company": "AI Dynamics",
+      "location": "Remote",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, TypeScript, Node.js, PostgreSQL. This role requires 2+ years of experience.",
+      "salary": "$90k - $185k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/9",
+      "postedAt": "2026-01-12T13:54:25.097Z",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "job-10",
+      "title": "Senior Software Engineer",
+      "company": "WebScale Technologies",
+      "location": "Chicago, IL",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Python, Django, AWS, Docker. This role requires 2+ years of experience.",
+      "salary": "$124k - $123k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/10",
+      "postedAt": "2026-01-10T13:54:25.097Z",
+      "skills": [
+        "Python",
+        "Django",
+        "AWS",
+        "Docker"
+      ]
+    },
+    {
+      "id": "job-11",
+      "title": "Frontend Engineer",
+      "company": "MobileFirst Corp",
+      "location": "Remote",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Vue, JavaScript, MongoDB, Express. This role requires 1+ years of experience.",
+      "salary": "$112k - $122k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/11",
+      "postedAt": "2026-01-20T13:54:25.097Z",
+      "skills": [
+        "Vue",
+        "JavaScript",
+        "MongoDB",
+        "Express"
+      ]
+    },
+    {
+      "id": "job-12",
+      "title": "Backend Developer",
+      "company": "SecureStack",
+      "location": "Boston, MA",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: Java, Spring, Kubernetes, MySQL. This role requires 3+ years of experience.",
+      "salary": "$102k - $183k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/12",
+      "postedAt": "2026-01-21T13:54:25.097Z",
+      "skills": [
+        "Java",
+        "Spring",
+        "Kubernetes",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "job-13",
+      "title": "Cloud Engineer",
+      "company": "TechFlow Inc",
+      "location": "Remote",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, Python, Flask, Redis. This role requires 3+ years of experience.",
+      "salary": "$91k - $129k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/13",
+      "postedAt": "2026-02-02T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Python",
+        "Flask",
+        "Redis"
+      ]
+    },
+    {
+      "id": "job-14",
+      "title": "Data Engineer",
+      "company": "DataStream Labs",
+      "location": "Remote",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Angular, TypeScript, Azure, SQL. This role requires 5+ years of experience.",
+      "salary": "$145k - $166k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/14",
+      "postedAt": "2026-01-18T13:54:25.097Z",
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "Azure",
+        "SQL"
+      ]
+    },
+    {
+      "id": "job-15",
+      "title": "Senior Frontend Developer",
+      "company": "CloudNine Systems",
+      "location": "Austin, TX",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Node.js, GraphQL, AWS, MongoDB. This role requires 4+ years of experience.",
+      "salary": "$106k - $159k",
+      "jobType": "internship",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/15",
+      "postedAt": "2026-01-14T13:54:25.097Z",
+      "skills": [
+        "Node.js",
+        "GraphQL",
+        "AWS",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "job-16",
+      "title": "Backend Engineer",
+      "company": "InnovateTech",
+      "location": "Seattle, WA",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: React, Next.js, Tailwind, Prisma. This role requires 4+ years of experience.",
+      "salary": "$142k - $191k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/16",
+      "postedAt": "2026-02-03T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Next.js",
+        "Tailwind",
+        "Prisma"
+      ]
+    },
+    {
+      "id": "job-17",
+      "title": "Full Stack Developer",
+      "company": "PixelPerfect Studios",
+      "location": "Remote",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, TypeScript, Node.js, PostgreSQL. This role requires 3+ years of experience.",
+      "salary": "$128k - $182k",
+      "jobType": "contract",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/17",
+      "postedAt": "2026-01-23T13:54:25.097Z",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "job-18",
+      "title": "React Developer",
+      "company": "CodeCraft Solutions",
+      "location": "Bangalore, India",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Python, Django, AWS, Docker. This role requires 3+ years of experience.",
+      "salary": "$124k - $141k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/18",
+      "postedAt": "2026-01-13T13:54:25.097Z",
+      "skills": [
+        "Python",
+        "Django",
+        "AWS",
+        "Docker"
+      ]
+    },
+    {
+      "id": "job-19",
+      "title": "Node.js Engineer",
+      "company": "NextGen Software",
+      "location": "London, UK",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Vue, JavaScript, MongoDB, Express. This role requires 5+ years of experience.",
+      "salary": "$80k - $132k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/19",
+      "postedAt": "2026-01-17T13:54:25.097Z",
+      "skills": [
+        "Vue",
+        "JavaScript",
+        "MongoDB",
+        "Express"
+      ]
+    },
+    {
+      "id": "job-20",
+      "title": "Python Developer",
+      "company": "DevOps Pro",
+      "location": "Berlin, Germany",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: Java, Spring, Kubernetes, MySQL. This role requires 5+ years of experience.",
+      "salary": "$140k - $143k",
+      "jobType": "contract",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/20",
+      "postedAt": "2026-02-06T13:54:25.097Z",
+      "skills": [
+        "Java",
+        "Spring",
+        "Kubernetes",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "job-21",
+      "title": "DevOps Engineer",
+      "company": "AI Dynamics",
+      "location": "Toronto, Canada",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, Python, Flask, Redis. This role requires 3+ years of experience.",
+      "salary": "$135k - $172k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/21",
+      "postedAt": "2026-01-26T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Python",
+        "Flask",
+        "Redis"
+      ]
+    },
+    {
+      "id": "job-22",
+      "title": "Software Engineer",
+      "company": "WebScale Technologies",
+      "location": "Remote",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Angular, TypeScript, Azure, SQL. This role requires 4+ years of experience.",
+      "salary": "$80k - $123k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/22",
+      "postedAt": "2026-01-31T13:54:25.097Z",
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "Azure",
+        "SQL"
+      ]
+    },
+    {
+      "id": "job-23",
+      "title": "Junior Developer",
+      "company": "MobileFirst Corp",
+      "location": "Denver, CO",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Node.js, GraphQL, AWS, MongoDB. This role requires 3+ years of experience.",
+      "salary": "$125k - $183k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/23",
+      "postedAt": "2026-01-14T13:54:25.097Z",
+      "skills": [
+        "Node.js",
+        "GraphQL",
+        "AWS",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "job-24",
+      "title": "Senior Software Engineer",
+      "company": "SecureStack",
+      "location": "Remote",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: React, Next.js, Tailwind, Prisma. This role requires 5+ years of experience.",
+      "salary": "$110k - $185k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/24",
+      "postedAt": "2026-01-16T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Next.js",
+        "Tailwind",
+        "Prisma"
+      ]
+    },
+    {
+      "id": "job-25",
+      "title": "Frontend Engineer",
+      "company": "TechFlow Inc",
+      "location": "San Francisco, CA",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, TypeScript, Node.js, PostgreSQL. This role requires 3+ years of experience.",
+      "salary": "$141k - $192k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/25",
+      "postedAt": "2026-02-02T13:54:25.097Z",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "job-26",
+      "title": "Backend Developer",
+      "company": "DataStream Labs",
+      "location": "New York, NY",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Python, Django, AWS, Docker. This role requires 4+ years of experience.",
+      "salary": "$126k - $137k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/26",
+      "postedAt": "2026-01-18T13:54:25.097Z",
+      "skills": [
+        "Python",
+        "Django",
+        "AWS",
+        "Docker"
+      ]
+    },
+    {
+      "id": "job-27",
+      "title": "Cloud Engineer",
+      "company": "CloudNine Systems",
+      "location": "Remote",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Vue, JavaScript, MongoDB, Express. This role requires 3+ years of experience.",
+      "salary": "$111k - $161k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/27",
+      "postedAt": "2026-02-02T13:54:25.097Z",
+      "skills": [
+        "Vue",
+        "JavaScript",
+        "MongoDB",
+        "Express"
+      ]
+    },
+    {
+      "id": "job-28",
+      "title": "Data Engineer",
+      "company": "InnovateTech",
+      "location": "Remote",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: Java, Spring, Kubernetes, MySQL. This role requires 4+ years of experience.",
+      "salary": "$151k - $196k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/28",
+      "postedAt": "2026-02-06T13:54:25.097Z",
+      "skills": [
+        "Java",
+        "Spring",
+        "Kubernetes",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "job-29",
+      "title": "Senior Frontend Developer",
+      "company": "PixelPerfect Studios",
+      "location": "Remote",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, Python, Flask, Redis. This role requires 1+ years of experience.",
+      "salary": "$105k - $161k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/29",
+      "postedAt": "2026-01-19T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Python",
+        "Flask",
+        "Redis"
+      ]
+    },
+    {
+      "id": "job-30",
+      "title": "Backend Engineer",
+      "company": "CodeCraft Solutions",
+      "location": "Bangalore, India",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Angular, TypeScript, Azure, SQL. This role requires 5+ years of experience.",
+      "salary": "$115k - $175k",
+      "jobType": "contract",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/30",
+      "postedAt": "2026-01-30T13:54:25.097Z",
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "Azure",
+        "SQL"
+      ]
+    },
+    {
+      "id": "job-31",
+      "title": "Full Stack Developer",
+      "company": "NextGen Software",
+      "location": "London, UK",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Node.js, GraphQL, AWS, MongoDB. This role requires 4+ years of experience.",
+      "salary": "$98k - $166k",
+      "jobType": "contract",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/31",
+      "postedAt": "2026-01-31T13:54:25.097Z",
+      "skills": [
+        "Node.js",
+        "GraphQL",
+        "AWS",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "job-32",
+      "title": "React Developer",
+      "company": "DevOps Pro",
+      "location": "Berlin, Germany",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: React, Next.js, Tailwind, Prisma. This role requires 2+ years of experience.",
+      "salary": "$101k - $195k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/32",
+      "postedAt": "2026-01-21T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Next.js",
+        "Tailwind",
+        "Prisma"
+      ]
+    },
+    {
+      "id": "job-33",
+      "title": "Node.js Engineer",
+      "company": "AI Dynamics",
+      "location": "Toronto, Canada",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, TypeScript, Node.js, PostgreSQL. This role requires 1+ years of experience.",
+      "salary": "$111k - $199k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/33",
+      "postedAt": "2026-01-12T13:54:25.097Z",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "job-34",
+      "title": "Python Developer",
+      "company": "WebScale Technologies",
+      "location": "Chicago, IL",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Python, Django, AWS, Docker. This role requires 3+ years of experience.",
+      "salary": "$152k - $173k",
+      "jobType": "contract",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/34",
+      "postedAt": "2026-01-16T13:54:25.097Z",
+      "skills": [
+        "Python",
+        "Django",
+        "AWS",
+        "Docker"
+      ]
+    },
+    {
+      "id": "job-35",
+      "title": "DevOps Engineer",
+      "company": "MobileFirst Corp",
+      "location": "Remote",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Vue, JavaScript, MongoDB, Express. This role requires 5+ years of experience.",
+      "salary": "$100k - $148k",
+      "jobType": "internship",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/35",
+      "postedAt": "2026-01-10T13:54:25.097Z",
+      "skills": [
+        "Vue",
+        "JavaScript",
+        "MongoDB",
+        "Express"
+      ]
+    },
+    {
+      "id": "job-36",
+      "title": "Software Engineer",
+      "company": "SecureStack",
+      "location": "Boston, MA",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: Java, Spring, Kubernetes, MySQL. This role requires 4+ years of experience.",
+      "salary": "$110k - $183k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/36",
+      "postedAt": "2026-01-20T13:54:25.097Z",
+      "skills": [
+        "Java",
+        "Spring",
+        "Kubernetes",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "job-37",
+      "title": "Junior Developer",
+      "company": "TechFlow Inc",
+      "location": "San Francisco, CA",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, Python, Flask, Redis. This role requires 1+ years of experience.",
+      "salary": "$125k - $150k",
+      "jobType": "internship",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/37",
+      "postedAt": "2026-01-10T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Python",
+        "Flask",
+        "Redis"
+      ]
+    },
+    {
+      "id": "job-38",
+      "title": "Senior Software Engineer",
+      "company": "DataStream Labs",
+      "location": "Remote",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Angular, TypeScript, Azure, SQL. This role requires 5+ years of experience.",
+      "salary": "$102k - $185k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/38",
+      "postedAt": "2026-02-01T13:54:25.097Z",
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "Azure",
+        "SQL"
+      ]
+    },
+    {
+      "id": "job-39",
+      "title": "Frontend Engineer",
+      "company": "CloudNine Systems",
+      "location": "Austin, TX",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Node.js, GraphQL, AWS, MongoDB. This role requires 3+ years of experience.",
+      "salary": "$116k - $199k",
+      "jobType": "internship",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/39",
+      "postedAt": "2026-01-26T13:54:25.097Z",
+      "skills": [
+        "Node.js",
+        "GraphQL",
+        "AWS",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "job-40",
+      "title": "Backend Developer",
+      "company": "InnovateTech",
+      "location": "Seattle, WA",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: React, Next.js, Tailwind, Prisma. This role requires 1+ years of experience.",
+      "salary": "$104k - $190k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/40",
+      "postedAt": "2026-01-26T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Next.js",
+        "Tailwind",
+        "Prisma"
+      ]
+    },
+    {
+      "id": "job-41",
+      "title": "Cloud Engineer",
+      "company": "PixelPerfect Studios",
+      "location": "Remote",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, TypeScript, Node.js, PostgreSQL. This role requires 4+ years of experience.",
+      "salary": "$85k - $153k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/41",
+      "postedAt": "2026-01-16T13:54:25.097Z",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "job-42",
+      "title": "Data Engineer",
+      "company": "CodeCraft Solutions",
+      "location": "Remote",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Python, Django, AWS, Docker. This role requires 1+ years of experience.",
+      "salary": "$100k - $159k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/42",
+      "postedAt": "2026-01-24T13:54:25.097Z",
+      "skills": [
+        "Python",
+        "Django",
+        "AWS",
+        "Docker"
+      ]
+    },
+    {
+      "id": "job-43",
+      "title": "Senior Frontend Developer",
+      "company": "NextGen Software",
+      "location": "London, UK",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Vue, JavaScript, MongoDB, Express. This role requires 1+ years of experience.",
+      "salary": "$155k - $191k",
+      "jobType": "full-time",
+      "workMode": "on-site",
+      "url": "https://example.com/jobs/43",
+      "postedAt": "2026-01-31T13:54:25.097Z",
+      "skills": [
+        "Vue",
+        "JavaScript",
+        "MongoDB",
+        "Express"
+      ]
+    },
+    {
+      "id": "job-44",
+      "title": "Backend Engineer",
+      "company": "DevOps Pro",
+      "location": "Remote",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: Java, Spring, Kubernetes, MySQL. This role requires 4+ years of experience.",
+      "salary": "$134k - $139k",
+      "jobType": "internship",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/44",
+      "postedAt": "2026-02-07T13:54:25.097Z",
+      "skills": [
+        "Java",
+        "Spring",
+        "Kubernetes",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "job-45",
+      "title": "Full Stack Developer",
+      "company": "AI Dynamics",
+      "location": "Remote",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, Python, Flask, Redis. This role requires 5+ years of experience.",
+      "salary": "$85k - $191k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/45",
+      "postedAt": "2026-01-24T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Python",
+        "Flask",
+        "Redis"
+      ]
+    },
+    {
+      "id": "job-46",
+      "title": "React Developer",
+      "company": "WebScale Technologies",
+      "location": "Remote",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Angular, TypeScript, Azure, SQL. This role requires 1+ years of experience.",
+      "salary": "$112k - $183k",
+      "jobType": "internship",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/46",
+      "postedAt": "2026-02-04T13:54:25.097Z",
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "Azure",
+        "SQL"
+      ]
+    },
+    {
+      "id": "job-47",
+      "title": "Node.js Engineer",
+      "company": "MobileFirst Corp",
+      "location": "Remote",
+      "description": "Exciting opportunity to work on high-impact projects in a fast-paced environment. You'll architect solutions, mentor junior developers, and contribute to our engineering culture. Key skills: Node.js, GraphQL, AWS, MongoDB. This role requires 5+ years of experience.",
+      "salary": "$89k - $176k",
+      "jobType": "full-time",
+      "workMode": "remote",
+      "url": "https://example.com/jobs/47",
+      "postedAt": "2026-01-18T13:54:25.097Z",
+      "skills": [
+        "Node.js",
+        "GraphQL",
+        "AWS",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "job-48",
+      "title": "Python Developer",
+      "company": "SecureStack",
+      "location": "Boston, MA",
+      "description": "We're seeking a talented engineer to help us scale our platform. You'll work closely with product and design teams to deliver exceptional user experiences. Key skills: React, Next.js, Tailwind, Prisma. This role requires 5+ years of experience.",
+      "salary": "$133k - $191k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/48",
+      "postedAt": "2026-01-25T13:54:25.097Z",
+      "skills": [
+        "React",
+        "Next.js",
+        "Tailwind",
+        "Prisma"
+      ]
+    },
+    {
+      "id": "job-49",
+      "title": "DevOps Engineer",
+      "company": "TechFlow Inc",
+      "location": "San Francisco, CA",
+      "description": "We're looking for a passionate developer to join our growing team. You'll work on cutting-edge projects and collaborate with talented engineers. Requirements: Strong programming skills, excellent problem-solving abilities, and a passion for clean code. Key skills: React, TypeScript, Node.js, PostgreSQL. This role requires 5+ years of experience.",
+      "salary": "$110k - $156k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/49",
+      "postedAt": "2026-01-26T13:54:25.097Z",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "job-50",
+      "title": "Software Engineer",
+      "company": "DataStream Labs",
+      "location": "New York, NY",
+      "description": "Join our innovative team building the next generation of web applications. You'll be responsible for designing and implementing scalable solutions. We value creativity, teamwork, and continuous learning. Key skills: Python, Django, AWS, Docker. This role requires 1+ years of experience.",
+      "salary": "$158k - $155k",
+      "jobType": "full-time",
+      "workMode": "hybrid",
+      "url": "https://example.com/jobs/50",
+      "postedAt": "2026-01-20T13:54:25.097Z",
+      "skills": [
+        "Python",
+        "Django",
+        "AWS",
+        "Docker"
+      ]
+    }
+  ]
+}
